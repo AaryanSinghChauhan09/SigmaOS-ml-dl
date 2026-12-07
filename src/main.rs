@@ -82,7 +82,7 @@ fn main() -> ExitCode {
     match cmd {
         "metrics" => {
             let nums: Vec<f64> = args[1..].iter().filter_map(|s| s.parse().ok()).collect();
-            if nums.len() % 2 != 0 || nums.len() < 4 {
+            if !nums.len().is_multiple_of(2) || nums.len() < 4 {
                 eprintln!("usage: metrics <y_true...> <y_pred...> (equal counts, >=2 pairs)");
                 return ExitCode::from(2);
             }
