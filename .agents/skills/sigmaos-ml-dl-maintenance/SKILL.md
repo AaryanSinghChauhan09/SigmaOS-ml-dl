@@ -1,6 +1,6 @@
 ---
 name: sigmaos-ml-dl-maintenance
-description: Maintain SigmaOS-ml-dl (sigmaos): Maintain SigmaOS-ml-dl implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-ml-dl (sigmaos): Maintain SigmaOS-ml-dl implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-ml-dl Maintenance & Parity Skill
