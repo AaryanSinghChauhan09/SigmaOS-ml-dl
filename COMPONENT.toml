@@ -1,5 +1,6 @@
 [component]
 name = "ml-dl"
+description = "SigmaOS-ml-dl — linear regression CLI"
 id = "sigmaos-ml-dl"
 kind = "component"
 license = "GPL-3.0-or-later"
