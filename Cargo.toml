@@ -3,7 +3,7 @@ name = "sigmaos-ml-dl"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS-ml-dl â linear regression CLI"
+description = "SigmaOS-ml-dl — linear regression CLI"
 
 [dependencies]
 
