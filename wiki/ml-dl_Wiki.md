@@ -1,6 +1,6 @@
 # SigmaOS-ml-dl Component Wiki
 
-SigmaOS SigmaOS-ml-dl component
+SigmaOS-ml-dl — linear regression CLI
 
 ## Overview
 
