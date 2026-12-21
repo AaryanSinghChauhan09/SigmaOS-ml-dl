@@ -4,7 +4,7 @@ SigmaOS-ml-dl — linear regression CLI.
 
 ## Overview
 
-`SigmaOS-ml-dl` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-ml-dl` — SigmaOS-ml-dl — linear regression CLI. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
