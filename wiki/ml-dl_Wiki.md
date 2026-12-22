@@ -6,7 +6,7 @@ SigmaOS-ml-dl — linear regression CLI
 
 SigmaOS-ml-dl is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-ml-dl`
 
 **Depends on:** (none)
 
