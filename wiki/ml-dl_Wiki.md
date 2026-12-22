@@ -1,10 +1,10 @@
 # SigmaOS-ml-dl Component Wiki
 
-SigmaOS-ml-dl — linear regression CLI
+Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics
 
 ## Overview
 
-SigmaOS-ml-dl is a SigmaOS component. **Kind:** component · **Category:** sigmaos
+Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics . **Kind:** component · **Category:** sigmaos
 
 **Provides:** `sigmaos-ml-dl`
 

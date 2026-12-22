@@ -1,10 +1,10 @@
 # SigmaOS-ml-dl
 
-SigmaOS-ml-dl — linear regression CLI.
+Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics.
 
 ## Overview
 
-`SigmaOS-ml-dl` — SigmaOS-ml-dl — linear regression CLI. It follows the fleet-wide
+`SigmaOS-ml-dl` — Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 

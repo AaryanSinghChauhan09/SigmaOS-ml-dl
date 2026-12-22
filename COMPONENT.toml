@@ -1,6 +1,6 @@
 [component]
 name = "ml-dl"
-description = "SigmaOS-ml-dl — linear regression CLI"
+description = "Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics"
 id = "sigmaos-ml-dl"
 kind = "component"
 license = "GPL-3.0-or-later"

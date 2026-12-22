@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS-ml-dl — linear regression CLI
+- **Description:** Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `ml-dl` · Version `0.1.0` · Kind `component` · Category `sigmaos`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
