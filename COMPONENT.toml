@@ -1,5 +1,5 @@
 [component]
-name = "ml-dl"
+name = "SigmaOS-ml-dl"
 description = "Foundational ML primitives — linear regression with batch gradient descent, feature standardization, and regression metrics"
 id = "sigmaos-ml-dl"
 kind = "component"
