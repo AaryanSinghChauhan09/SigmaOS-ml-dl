@@ -15,4 +15,4 @@ provides = ["sigmaos-ml-dl"]
 depends_on = []
 
 [maturity]
-status = "implemented"
+status = "Implemented"
